@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para o Meu CHUCHUZINHO ❤️</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💞</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Estilo CSS Romântico */
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background: linear-gradient(135deg, #fcefee 0%, #ffebee 100%); /* Degradê rosa pálido e creme */
+            color: #4a4a4a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            line-height: 1.8;
+            overflow-x: hidden; /* Evita barra de rolagem horizontal */
+        }
+
+        .container {
+            background-color: white;
+            padding: 40px 30px;
+            border-radius: 25px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            max-width: 650px;
+            width: 100%;
+            animation: fadeInScale 1.8s ease-out forwards;
+            position: relative;
+            overflow: hidden; /* Para garantir que o coração animado não saia */
+        }
+
+        @keyframes fadeInScale {
+            from { opacity: 0; transform: scale(0.9) translateY(30px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #e57373; /* Tom de rosa romântico */
+            font-size: 3.2em;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+            animation: pulse 2s infinite ease-in-out;
+        }
+
+        h2 {
+            font-family: 'Dancing Script', cursive;
+            color: #ef9a9a;
+            font-size: 1.8em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+            color: #5a5a5a;
+        }
+
+        .highlight {
+            color: #e57373;
+            font-weight: bold;
+        }
+
+        .gif-container {
+            margin: 30px auto;
+            max-width: 300px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .gif-container:hover {
+            transform: scale(1.03);
+        }
+
+        .gif-container img {
+            width: 100%;
+            display: block;
+        }
+
+        .music-box {
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px dashed #ffcdd2;
+        }
+
+        .music-box p {
+            font-size: 1.15em;
+            margin-bottom: 15px;
+            color: #e57373;
+            font-weight: bold;
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        iframe {
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        }
+
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2em;
+            color: #d64d78;
+            margin-top: 40px;
+            border-top: 1px dashed #ffcdd2;
+            padding-top: 20px;
+        }
+
+        /* Pequenos corações flutuantes */
+        .heart {
+            position: absolute;
+            background-color: rgba(255, 105, 180, 0.7); /* Pink */
+            width: 10px;
+            height: 10px;
+            transform: rotate(-45deg);
+            animation: floatHearts 10s infinite;
+            z-index: 0;
+            opacity: 0;
+        }
+        .heart::before, .heart::after {
+            content: '';
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background-color: rgba(255, 105, 180, 0.7);
+            border-radius: 50%;
+        }
+        .heart::before {
+            top: -5px;
+            left: 0;
+        }
+        .heart::after {
+            left: 5px;
+            top: 0;
+        }
+
+        .heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .heart:nth-child(2) { left: 30%; animation-delay: 2s; animation-duration: 9s;}
+        .heart:nth-child(3) { left: 50%; animation-delay: 4s; animation-duration: 11s;}
+        .heart:nth-child(4) { left: 70%; animation-delay: 6s; animation-duration: 8s;}
+        .heart:nth-child(5) { left: 90%; animation-delay: 8s; animation-duration: 10s;}
+
+
+        @keyframes floatHearts {
+            0% { transform: translateY(100vh) rotate(-45deg); opacity: 0; }
+            20% { opacity: 0.8; }
+            100% { transform: translateY(-100px) rotate(-45deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+
+    <h1>💖 Meu Anjo, Chuchu! 💖</h1>
+
+    <p class="message">
+        Estar com você me faz perceber que a vida pode ser muito mais bonita. Quero estar sempre presente, conquistando você a cada dia, te enchendo de amor, carinho e pequenas surpresas que façam você se sentir tão especial quanto é para mim.Este pequeno cantinho é só para você, para celebrar o carinho e amor que tenho por ti !!
+        
+        <br><br>
+        Lembre-se sempre o quanto você é <span class="highlight">especial e o quanto eu gosto de você</span>. Sou feliz demais por ter conhecido você!
+    </p>
+
+    <h2>Um Pequeno Gesto de Carinho, essas rosas digitias enviadas pelo DOGUINHO para você 💖</h2>
+    <div class="gif-container">
+        <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHd2bHhwa3MwYWF5bWxqaGp2ZnU1ZXl3eTAzb3Q1ZnR0a3dodzhtYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/X5893XlD3N100vPez1/giphy.gif" alt="GIF Romântico">
+    </div>
+
+    <p>
+        "Nossos momentos juntos são os meus favoritos! Mal posso esperar pelo nosso próximo encontro!"
+    </p>
+
+    <div class="music-box">
+        <p>Escolhi uma musica que me lembra Você! 🎶</p>
+        
+        <iframe 
+            width="100%" 
+            height="315" 
+            src="https://open.spotify.com/embed/track/7Elw15XWLpOi4qzHyAwa9e?utm_source=generator" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen
+        ></iframe>
+
+        <p>Agora é sua vez de escolhar uma musica hahaha 🎶</p>
+        
+    </div>
+
+    <p class="message" style="margin-top: 30px;">
+        Espero que este mimo digital te traga um sorriso tão lindo quanto o seu.
+        Com todo o meu amor, sempre!
+    </p>
+
+    <p class="signature">Do seu admirador preferido , CHUCHU 💖</p>
+</div>
+
+</body>
+</html>
